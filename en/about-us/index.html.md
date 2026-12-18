@@ -71,12 +71,31 @@ A selection of videos captures the atmosphere of the evenings, which have become
 The video loads from YouTube only after you click.
 
 Hippokrates Endowment Fund
+
+Charity concert 2026
+
+Helping together
+
 Learn More About Our Support for the Hippokrates Endowment Fund
+
+CIB GROUP donation
+
+CZK 1 million
+
+to the Hippokrates Endowment Fund
+
+Total raised, more than
+
+CZK 1.5 million
+
+over the charity evening
+
 EvRam Band Charity Concerts
 Photo: Tereza Španko
 
 Photographs from each year capture EvRam Band performances and gatherings of guests who regularly join us in supporting the fund.
 
+Year
 Photo: Tereza Španko
 
 ## How We Work We Own Responsibly and Manage with Care

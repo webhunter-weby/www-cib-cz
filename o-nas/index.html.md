@@ -71,12 +71,31 @@ Výběr videí přibližuje atmosféru večerů, které se staly pevnou součás
 Video se z YouTube načte až po kliknutí.
 
 Nadační fond Hippokrates
+
+Benefiční koncert 2026
+
+Společně pomáháme
+
 Více o naší podpoře Nadačního fondu Hippokrates
+
+Dar CIB GROUP
+
+1 mil. Kč
+
+pro Nadační fond Hippokrates
+
+Vybráno celkem přes
+
+1,5 mil. Kč
+
+během benefičního večera
+
 Benefiční koncerty EvRam Band
 Foto: Tereza Španko
 
 Fotografie z jednotlivých ročníků zachycují vystoupení EvRam Band i setkání hostů, kteří se k podpoře fondu pravidelně připojují.
 
+Ročník
 Foto: Tereza Španko
 
 ## Jak pracujeme Vlastníme s odpovědností, spravujeme s péčí
